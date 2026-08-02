@@ -1,2 +1,2 @@
 # Hello World
-This project displays Hello World using HTML
+This project displays Hello World <br> using HTML
